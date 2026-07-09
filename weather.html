@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CookVerse | Weather</title>
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🍳 Smart Recipe</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="contact.html">Contact</a>
+            <a href="todo.html">Cooking Planner</a>
+            <a href="quiz.html">Recipe Quiz</a>
+            <a href="weather.html">Weather</a>
+        </nav>
+    </header>
+
+    <!-- Weather Section -->
+    <div class="weather-container">
+
+        <h2>🌦️ Check Today's Weather</h2>
+
+        <p>Enter your city name to get the current weather.</p>
+
+        <input
+            type="text"
+            id="city"
+            placeholder="Enter City Name">
+
+        <button onclick="getWeather()">
+            Check Weather
+        </button>
+
+        <div id="weatherResult">
+
+            <h3 id="cityName"></h3>
+
+            <p id="temperature"></p>
+
+            <p id="description"></p>
+
+            <p id="humidity"></p>
+
+            <p id="wind"></p>
+
+        </div>
+
+    </div>
+
+    <script src="weather.js"></script>
+
+</body>
+</html>

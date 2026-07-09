@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CookVerse | Recipe Quiz</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🍳 Smart Recipe</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="contact.html">Contact</a>
+            <a href="todo.html">Cooking Planner</a>
+            <a href="quiz.html">Recipe Quiz</a>
+            <a href="weather.html">Weather</a>
+        </nav>
+    </header>
+
+    <!-- Quiz Container -->
+    <div class="quiz-container">
+
+        <h2>🧠 Recipe Quiz</h2>
+
+        <div id="quiz">
+
+            <h3 id="question">
+                Question will appear here
+            </h3>
+
+            <div class="options">
+    <button class="option-btn" id="option0" onclick="checkAnswer(0)">A. </button>
+
+    <button class="option-btn" id="option1" onclick="checkAnswer(1)">B. </button>
+
+    <button class="option-btn" id="option2" onclick="checkAnswer(2)">C. </button>
+
+    <button class="option-btn" id="option3" onclick="checkAnswer(3)">D. </button>
+</div>
+            <button id="nextBtn" onclick="nextQuestion()">
+                Next Question
+            </button>
+
+        </div>
+
+       <div id="result" style="display:none;">
+
+    <h2>🎉 Quiz Completed!</h2>
+
+    <h3 id="score"></h3>
+
+    <p>Now check today's weather before planning your cooking!</p>
+
+    <button onclick="window.location.href='weather.html'">
+        🌦️ Check Weather
+    </button>
+
+    <br><br>
+
+    <button onclick="location.reload()">
+        Restart Quiz
+    </button>
+
+</div>
+    </div>
+
+    <script src="quiz.js"></script>
+
+</body>
+</html>
